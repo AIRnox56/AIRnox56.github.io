@@ -72,7 +72,7 @@
 
 <button id="surpriseBtn">Click Me!</button>
 
-<h1 id="birthdayText">🎂 Happy Birthday NAAAAADIIIIIIIIIIIIAAAAAAA 🎂</h1>
+<h1 id="birthdayText">🎂 Happy Birthday malak 🎂</h1>
 
 <div id="confetti"></div>
 
